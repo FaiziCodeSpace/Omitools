@@ -1,0 +1,26 @@
+{
+  "slug": "srt-vs-vtt-subtitle-formats-explained",
+  "title": "SRT vs VTT: Subtitle Formats Explained",
+  "date": "2026-03-05",
+  "author": "Format Converter Team",
+  "excerpt": "If a video platform rejected your subtitle file, it's probably a format mismatch. Here's the difference between SRT, VTT, and the other subtitle formats you'll run into.",
+  "keywords": ["srt vs vtt", "subtitle format", "convert srt to vtt", "caption file formats"],
+  "body": [
+    { "type": "p", "text": "Subtitle files are simpler than they look: underneath the different extensions, they're almost always plain text listing timestamps paired with lines of dialogue. The differences between formats come down to syntax details and which features each one supports." },
+    { "type": "h2", "text": "SRT: the plain-text standard" },
+    { "type": "p", "text": "SubRip (.srt) is the oldest and most widely supported subtitle format still in common use. Each entry has a sequence number, a start and end timestamp, and the subtitle text. It has no styling support, no font or color options, which is exactly why it's so portable: nearly every video player and platform can parse it without ambiguity." },
+    { "type": "h2", "text": "VTT: built for the web" },
+    { "type": "p", "text": "WebVTT (.vtt) was designed specifically for the HTML5 <track> element, so it's what you'll need if you're embedding captions directly in a web video player. It uses the same basic timestamp-plus-text structure as SRT but adds optional styling, positioning, and metadata cues that browsers can render. If you're building a video page and your captions aren't showing up, check whether the platform expects VTT specifically rather than SRT." },
+    { "type": "h2", "text": "ASS and SSA: for styled subtitles" },
+    { "type": "p", "text": "Advanced SubStation Alpha (.ass) and its predecessor SubStation Alpha (.ssa) support far more: custom fonts, colors, positioning, and animation, which is why fan-subtitled video and karaoke-style captions often use them. That flexibility comes at the cost of compatibility, many platforms either ignore the styling or reject the format outright." },
+    { "type": "h2", "text": "Which format do you actually need?" },
+    { "type": "ul", "items": [
+      "Uploading to YouTube, Vimeo, or most video platforms: SRT is almost always accepted",
+      "Embedding captions in your own website's video player: VTT",
+      "Distributing stylized fan subtitles or karaoke timing: ASS/SSA",
+      "Editing in most subtitle software: any of the above, since they all edit similarly"
+    ] },
+    { "type": "h2", "text": "Converting between subtitle formats" },
+    { "type": "p", "text": "Because these formats share the same underlying timestamp-and-text structure, converting between them mostly means reformatting syntax rather than transforming data, which makes it a very safe, lossless-feeling conversion for the dialogue and timing. Styling information from ASS/SSA won't carry over into SRT or VTT, since those simpler formats have nowhere to put it, but the actual captions and timing will be preserved." }
+  ]
+}

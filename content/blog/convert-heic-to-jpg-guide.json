@@ -1,0 +1,27 @@
+{
+  "slug": "convert-heic-to-jpg-guide",
+  "title": "How to Convert HEIC to JPG (And Why Your iPhone Photos Won't Open Everywhere)",
+  "date": "2026-05-12",
+  "author": "Format Converter Team",
+  "excerpt": "HEIC is a great format for saving space on your iPhone, but it breaks compatibility with a lot of apps and older devices. Here's what it is and how to convert it to JPG in seconds.",
+  "keywords": ["heic to jpg", "convert heic", "iphone photo format", "heic converter"],
+  "body": [
+    { "type": "p", "text": "If you've ever tried to upload an iPhone photo to a website or send it to a Windows or Android user and had it fail to open, you've run into HEIC. Apple made HEIC (High Efficiency Image Container) the default photo format starting with iOS 11, and while it's genuinely a better format in several ways, it isn't yet universally supported." },
+    { "type": "h2", "text": "What is HEIC, and why did Apple switch to it?" },
+    { "type": "p", "text": "HEIC is Apple's implementation of the HEIF standard, which uses far more efficient compression than JPEG. In practice, a HEIC file can hold the same visual quality as a JPEG at roughly half the file size, which matters a lot when you're storing thousands of photos on a phone with fixed storage. It also supports things JPEG can't, like storing Live Photos, depth data from portrait mode, and 16-bit color." },
+    { "type": "h2", "text": "Why HEIC causes compatibility problems" },
+    { "type": "p", "text": "The catch is that HEIC adoption outside Apple's ecosystem has been slow. Many web forms, older Android phones, some Windows photo viewers, and plenty of content management systems still expect JPEG or PNG. When a HEIC upload fails silently or gets rejected, format mismatch is almost always the cause." },
+    { "type": "ul", "items": [
+      "Windows: needs an extra codec pack to preview HEIC files in File Explorer",
+      "Most web upload forms: reject HEIC outright or convert it server-side (and sometimes badly)",
+      "Older Android devices: usually can't open HEIC at all",
+      "Some printing services and photo labs: only accept JPEG or PNG"
+    ] },
+    { "type": "h2", "text": "Converting HEIC to JPG in your browser" },
+    { "type": "p", "text": "The fastest fix is converting the file to JPG before you share it. On the converter page, drop in your HEIC file, choose JPG as the target format, and download the result. Because this runs entirely client-side using your browser's own decoding pipeline, the photo never leaves your device, which matters if you're converting anything personal." },
+    { "type": "h2", "text": "Will you lose quality?" },
+    { "type": "p", "text": "Converting HEIC to JPG is a lossy-to-lossy conversion, so there is some recompression, but at a high JPEG quality setting the difference is not visible to the eye for typical photos. What you will lose is anything JPEG structurally can't hold: Live Photo motion data and portrait-mode depth maps won't carry over, since JPEG has no place to store them. If you need those preserved, keep a HEIC backup and convert a copy for sharing." },
+    { "type": "h2", "text": "A quick tip for the future" },
+    { "type": "p", "text": "If you regularly hit this problem, you can set your iPhone to save photos as JPEG from the start: go to Settings > Camera > Formats and choose \"Most Compatible\" instead of \"High Efficiency.\" You'll use a bit more storage, but you'll skip the conversion step entirely for new photos." }
+  ]
+}

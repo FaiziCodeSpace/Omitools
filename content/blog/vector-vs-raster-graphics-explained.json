@@ -1,0 +1,26 @@
+{
+  "slug": "vector-vs-raster-graphics-explained",
+  "title": "Vector vs Raster: Why Your Logo Looks Blurry When You Resize It",
+  "date": "2026-01-20",
+  "author": "Format Converter Team",
+  "excerpt": "If a logo gets blocky when you make it bigger, it's probably stored in the wrong kind of format. Here's the real difference between vector and raster graphics.",
+  "keywords": ["vector vs raster", "svg vs png", "scalable graphics", "logo file format"],
+  "body": [
+    { "type": "p", "text": "This comes up constantly with logos: someone has a PNG that looks fine at its original size but turns into a blurry, blocky mess the moment it's enlarged for a banner or a sign. The fix isn't a better PNG, it's understanding that PNG was never going to work for that use case in the first place." },
+    { "type": "h2", "text": "Raster images are a grid of fixed pixels" },
+    { "type": "p", "text": "Formats like PNG, JPEG, and WebP are raster formats: the image is stored as a fixed grid of colored pixels. A 500x500 pixel image contains exactly that many pixels of information, no more. Scale it up, and the software has to invent new pixels by interpolating between existing ones, which is exactly what produces that soft, blocky look." },
+    { "type": "h2", "text": "Vector images are stored as math, not pixels" },
+    { "type": "p", "text": "Formats like SVG, AI, and EPS instead describe an image as shapes: paths, curves, and fills defined by mathematical coordinates. A circle is stored as \"a circle with this center and this radius,\" not as a grid of pixels approximating a circle. That means a vector image can be rendered at any size, from a favicon to a billboard, with perfectly sharp edges every time." },
+    { "type": "h2", "text": "So why doesn't everything use vector?" },
+    { "type": "p", "text": "Vector formats are excellent for images made of distinct shapes and flat colors, logos, icons, illustrations, typography, but they're a poor fit for photographs. A photo has continuous, complex variation in color and tone that doesn't reduce cleanly to a manageable number of shapes. That's exactly the kind of data raster formats are built to compress efficiently." },
+    { "type": "h2", "text": "How to tell which one you need" },
+    { "type": "ul", "items": [
+      "Logos, icons, and illustrations that need to scale: vector (SVG, AI, EPS)",
+      "Photographs and complex images with continuous color: raster (JPEG, PNG, WebP)",
+      "Print materials that might be resized for different formats: vector where possible",
+      "Anything going straight into a web page at a fixed size: raster is usually simpler and loads faster"
+    ] },
+    { "type": "h2", "text": "What conversion can and can't do" },
+    { "type": "p", "text": "You can always convert vector to raster: a program simply renders the shapes at whatever pixel size you ask for. Going the other direction, raster to vector, is much harder and not something a simple format conversion can do properly, since it requires reconstructing shapes from pixel data, which is really a specialized image-tracing process rather than a file format conversion. If you only have a raster logo and need a true vector version, you'll want to have it redrawn or traced, not just converted." }
+  ]
+}

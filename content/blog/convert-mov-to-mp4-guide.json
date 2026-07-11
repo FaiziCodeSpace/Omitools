@@ -1,0 +1,26 @@
+{
+  "slug": "convert-mov-to-mp4-guide",
+  "title": "How to Convert MOV to MP4 for Better Compatibility",
+  "date": "2026-04-10",
+  "author": "Format Converter Team",
+  "excerpt": "iPhone and Mac videos default to MOV, which plays fine on Apple devices but often stutters or fails to upload elsewhere. Converting to MP4 fixes almost all of it.",
+  "keywords": ["mov to mp4", "convert mov", "iphone video format", "video converter"],
+  "body": [
+    { "type": "p", "text": "MOV is Apple's QuickTime container format, and it's the default when you record video on an iPhone or export from Final Cut Pro. It's a perfectly capable container, but a lot of non-Apple software either doesn't recognize it or handles it inconsistently, which is why so many people end up needing to convert MOV to MP4 before uploading a video somewhere." },
+    { "type": "h2", "text": "MOV and MP4 are more similar than you'd think" },
+    { "type": "p", "text": "Here's the part that surprises people: MOV and MP4 are both container formats built on the same underlying ISO base media file format. The video inside is very often encoded with the same codec, usually H.264 or HEVC, in both cases. The container is really just packaging around the actual audio and video streams, similar to how a ZIP file can hold all sorts of different file types inside it." },
+    { "type": "h2", "text": "So why does it still cause problems?" },
+    { "type": "ul", "items": [
+      "Some web upload forms and CMS platforms explicitly allow-list .mp4 and reject .mov by extension, regardless of what's actually inside",
+      "Certain older media players and Android devices don't include a MOV demuxer",
+      "Video editing software aimed at Windows sometimes has shakier MOV support than MP4",
+      "Sharing platforms often re-encode MOV uploads more aggressively, hurting quality"
+    ] },
+    { "type": "h2", "text": "Converting MOV to MP4" },
+    { "type": "p", "text": "Because the video and audio codecs are frequently already compatible, converting MOV to MP4 can, in the best case, just be a fast container remux rather than a full re-encode. Our converter runs this through FFmpeg compiled to WebAssembly directly in your browser, so the file never has to be uploaded to a server first. Drop in your MOV file, choose MP4, and download the result." },
+    { "type": "h2", "text": "What to expect with quality and speed" },
+    { "type": "p", "text": "Conversion speed depends heavily on your device's hardware and the video's length and resolution, since the WASM build of FFmpeg does the work using your CPU rather than a dedicated video chip. For a typical phone-recorded clip, expect the process to take anywhere from a few seconds to a couple of minutes. If the source and target codecs line up, quality loss is minimal to none; if a full re-encode is required, use as high a quality setting as your workflow allows." },
+    { "type": "h2", "text": "One thing to watch for" },
+    { "type": "p", "text": "If your MOV file uses ProRes, an editing codec common in professional camera and Final Cut Pro workflows, be aware that MP4 doesn't support it well and the conversion will need to transcode to H.264 or HEVC instead. That's the right outcome for sharing and playback, but keep your original ProRes file if you plan to do further editing." }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "video-codecs-vs-containers-explained",
+  "title": "Codecs vs Containers: Why Two MP4 Files Can Behave Completely Differently",
+  "date": "2026-01-08",
+  "author": "Format Converter Team",
+  "excerpt": "Two files can both end in .mp4 and still play differently, or not play at all, on the same device. The reason is that a video format is really two formats stacked together.",
+  "keywords": ["video codec vs container", "mp4 codec", "video format explained", "h264 vs h265"],
+  "body": [
+    { "type": "p", "text": "It's a common source of confusion: someone has two .mp4 files, one plays perfectly and one won't open at all, or plays with no sound. The file extension alone doesn't tell the whole story, because a video file is actually two separate things bundled together, a container and a codec." },
+    { "type": "h2", "text": "The container is just packaging" },
+    { "type": "p", "text": "Think of the container format, like MP4, MKV, or MOV, as a box. It defines how video, audio, subtitles, and metadata are organized and synced inside the file, but it doesn't determine how any of that data is actually encoded. MP4 is a well-specified, widely supported box, which is why it's the safest general-purpose choice for sharing video." },
+    { "type": "h2", "text": "The codec is what's actually inside" },
+    { "type": "p", "text": "The codec is the algorithm used to compress the actual video and audio data before it goes in the box. H.264 (also called AVC) has been the dominant video codec for over a decade, supported by essentially everything. H.265 (HEVC) compresses roughly 25-50% better at the same quality but needs newer hardware or software to decode, and isn't supported everywhere yet. AV1 is newer still, with even better compression but narrower support so far." },
+    { "type": "h2", "text": "Why this explains your playback problem" },
+    { "type": "p", "text": "An MP4 file containing H.264 video and AAC audio will play almost everywhere. An MP4 file containing HEVC video, common from newer iPhones and cameras, will fail or play without the expected quality on older software that only knows how to decode H.264, even though both files share the identical .mp4 extension. The container matched; the codec inside didn't." },
+    { "type": "h2", "text": "What this means for converting video" },
+    { "type": "ul", "items": [
+      "Changing the container without changing the codec is fast, since the video/audio data is just repackaged, not re-encoded",
+      "Changing the codec always requires a full re-encode, which takes longer and can affect quality",
+      "\"Convert this video to MP4\" sometimes means only the container needs to change, and sometimes means both do, depending on the source codec",
+      "When in doubt, H.264 inside an MP4 container remains the safest combination for maximum compatibility"
+    ] },
+    { "type": "h2", "text": "How the converter handles this" },
+    { "type": "p", "text": "When you convert a video with our tool, FFmpeg inspects the source codec and picks an appropriate target codec for the container you've selected, doing a full re-encode when needed and a fast remux when it isn't. You don't need to choose the codec manually, just the target format, but understanding the difference explains why some conversions finish in seconds and others take longer." }
+  ]
+}

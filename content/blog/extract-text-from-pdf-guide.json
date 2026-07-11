@@ -1,0 +1,26 @@
+{
+  "slug": "extract-text-from-pdf-guide",
+  "title": "How to Pull Editable Text Out of a PDF (and When You'll Need OCR Instead)",
+  "date": "2026-02-18",
+  "author": "Format Converter Team",
+  "excerpt": "Not all PDFs are the same on the inside. Here's how to tell whether a PDF's text can be extracted directly, and why scanned documents need a different approach entirely.",
+  "keywords": ["extract text from pdf", "pdf to text", "convert pdf to word", "scanned pdf ocr"],
+  "body": [
+    { "type": "p", "text": "PDF was designed to make a document look identical everywhere it's opened, which is great for consistency but makes editing awkward. Whether you can easily pull text out of a given PDF actually depends on how that PDF was created in the first place." },
+    { "type": "h2", "text": "Two very different kinds of PDF" },
+    { "type": "p", "text": "A PDF exported from Word, Google Docs, or most modern software contains an actual text layer: the letters are stored as text objects with font and position information, even though the page renders as a fixed layout. A PDF created by scanning a paper document, on the other hand, is really just a picture of a page. There's no text layer at all, just pixels that happen to look like words." },
+    { "type": "h2", "text": "Extracting text when a text layer exists" },
+    { "type": "p", "text": "For PDFs with a real text layer, extraction is fast and exact: a parser walks through the text objects on each page and reads them out directly, with no guessing involved. This is what our converter does using PDF.js, the same engine that powers PDF viewing in Firefox. Drop in your PDF, choose TXT or HTML as the output, and the text comes out exactly as it's stored in the file." },
+    { "type": "h2", "text": "Why scanned PDFs are a different problem" },
+    { "type": "p", "text": "If your PDF is a scan, there's no text to extract, only image data. Getting editable text out of a scanned document requires OCR (optical character recognition), a process that analyzes the shapes in the image and guesses which characters they represent. OCR is a fundamentally different and much heavier process than text extraction, and its accuracy depends on scan quality, font, and layout complexity." },
+    { "type": "h2", "text": "How to tell which kind of PDF you have" },
+    { "type": "ul", "items": [
+      "Try selecting text with your cursor in a PDF viewer. If you can highlight individual words, it has a text layer.",
+      "If the whole page selects as one image, or nothing selects at all, it's a scan.",
+      "PDFs from printed forms, faxes, or photographed documents are almost always scans.",
+      "PDFs exported directly from a word processor, spreadsheet, or design tool almost always have a real text layer."
+    ] },
+    { "type": "h2", "text": "What our converter does and doesn't do" },
+    { "type": "p", "text": "To be direct about scope: this tool extracts existing text layers, it doesn't perform OCR on scanned images. If your selection test above shows a real text layer, the PDF-to-text and PDF-to-HTML conversions will work well. If it's a scan, you'll need a dedicated OCR tool instead." } 
+  ]
+}
